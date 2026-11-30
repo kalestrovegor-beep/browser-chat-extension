@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="popup.css">
+  <title>Browser Chat</title>
+</head>
+<body>
+  <main>
+    <h1>Browser Chat</h1>
+
+    <section id="setup">
+      <label>Имя
+        <input id="name" maxlength="64" placeholder="Ваше имя">
+      </label>
+      <label>Адрес сервера
+        <input id="server" placeholder="wss://chat.example.com">
+      </label>
+      <label>Код комнаты
+        <input id="room" maxlength="64" placeholder="например: friends-123">
+      </label>
+      <button id="connect">Подключиться</button>
+    </section>
+
+    <section id="chat" hidden>
+      <div class="toolbar">
+        <strong id="status">Подключение...</strong>
+        <button id="call" type="button">Позвонить</button>
+        <button id="hangup" type="button" hidden>Завершить</button>
+      </div>
+      <div id="messages" aria-live="polite"></div>
+      <form id="messageForm">
+        <input id="message" autocomplete="off" placeholder="Сообщение">
+        <button type="submit">Отправить</button>
+      </form>
+    </section>
+
+    <audio id="remoteAudio" autoplay></audio>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

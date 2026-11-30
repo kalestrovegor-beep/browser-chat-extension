@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Browser Chat",
+  "description": "Free private text chat and one-to-one WebRTC voice calls",
+  "version": "1.0.0",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Browser Chat"
+  },
+  "host_permissions": ["wss://*/*", "ws://*/*"]
+}
